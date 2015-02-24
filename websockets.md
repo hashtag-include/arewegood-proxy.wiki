@@ -35,4 +35,13 @@ This is the message a Proxy will send as a result of receiving a `api_token` mes
 }
 ```
 
-The logging messages work exactly as documented [here](https://github.com/hashtag-include/arewegood-web/wiki/Endpoints), for the rest calls. That is, there are currently __four types__ and the data is a _weak-typed_ field. 
+The logging messages work exactly as documented [here](https://github.com/hashtag-include/arewegood-web/wiki/Endpoints), for the rest calls. That is, there are currently __four types__ and the data is a _weak-typed_ field.
+
+# Authentication workflow
+
+To authenticate (or attempt to) a client must:
+
++ Open a websocket to the proxy
++ listen for an `api_token-response` message
++ send an `api_token` message
++ react in accordance to the `api_token-response` `data` contents
