@@ -1,6 +1,6 @@
 # General expectations/guidelines
 
-+ All communication over websockets follows the same guidelines given [here](https://github.com/hashtag-include/arewegood-web/wiki/Endpoints) __with the exception of authorization__.
++ All communication over websockets follows the same guidelines given [here](https://github.com/hashtag-include/arewegood-web/wiki/REST-API) __with the exception of authorization__.
 + Authorization over websockets is done with a sequence of messages, documented below.
 + If messages below are __not__ bidirectional, their direction is documented using one of the following. `STP` indicates the message flows from _sdk to proxy_. `PTS` indicates the message flows from _proxy to sdk_.
 
